@@ -66,7 +66,7 @@ ES = dict(
     day_h="Un día tipo",
     day=[("07:30", "Desayuno"), ("09:00", "Sesión en la nieve hasta las 12:00"), ("13:00", "Comida"), ("16:00", "Análisis de vídeo"), ("17:00", "Gimnasio o rocódromo"), ("20:00", "Cena")],
     gallery_h="Noviembre en Tignes",
-    gallery_alt=["Grupo en una cresta nevada bajo nubes", "Fila de esquiadores subiendo por una huella", "Cumbres rocosas nevadas con cielo azul", "Esquiadora en una vuelta maría con los esquís a la espalda", "Test incremental con portátil en el gimnasio", "Mesa con platos preparados por el cocinero", "Salón del chalet con vistas a la montaña", "Panorama de los Alpes nevados"],
+    gallery_alt=["Grupo en una cresta nevada bajo nubes", "Fila de esquiadores subiendo por una huella", "Cumbres rocosas nevadas con cielo azul", "Esquiadora en una vuelta maría con los esquís a la espalda", "Test incremental con portátil en el gimnasio", "Mesa con platos preparados por el cocinero", "Panorama de los Alpes nevados"],
     rev_h="Lo que cuentan",
     rev_p="Participantes de la edición 2025, en el vídeo resumen de Pablo.",
     quotes=[("Ha sido como vivir en una semana cinco, seis o siete años de evolución deportiva en el esquí de montaña.", "Participante · TTC 2025"),
@@ -78,7 +78,7 @@ ES = dict(
     pablo_h="Pablo Ral",
     pablo_role="Fundador y director técnico",
     pablo=["Director técnico y entrenador de la selección chilena de skimo", "Entrena a deportistas de la Copa del Mundo ISMF", "Campeón de España de relevos (2021 y 2022) y subcampeón de España de sprint (2024)", "Ha competido en Pierra Menta, Trofeo Mezzalama y Tour du Rutor"],
-    team=[("Daniel Izquierdo", "Entrenador · metodología"), ("Antonio Manuel Díaz", "Manager · médico"), ("José Carlos Núñez", "Nutrición"), ("Llorenç", "Fisioterapia"), ("Javi Martín", "Guía"), ("Víctor Pérez", "Foto y vídeo"), ("Joaquín", "Cocina")],
+    team=[("Daniel Izquierdo", "Entrenador · metodología"), ("José Carlos Núñez", "Nutrición"), ("Llorenç", "Fisioterapia"), ("Javi Martín", "Guía"), ("Víctor Pérez", "Foto y vídeo"), ("Joaquín", "Cocina")],
     team_note="Equipo de la edición 2026. Fotos de Víctor Pérez.",
     prac_h="Antes de venir",
     prac=[("Cómo llegar", "El aeropuerto más cercano es Ginebra. En noviembre no hay lanzaderas ni buses directos: al inscribirte te damos la hora del transfer del grupo, antes de que compres el vuelo."),
@@ -155,7 +155,7 @@ EN = dict(
     day_h="A typical day",
     day=[("07:30", "Breakfast"), ("09:00", "Session on snow until 12:00"), ("13:00", "Lunch"), ("16:00", "Video analysis"), ("17:00", "Gym or climbing wall"), ("20:00", "Dinner")],
     gallery_h="November in Tignes",
-    gallery_alt=["Group on a snowy ridge under clouds", "Line of skiers climbing a skin track", "Snowy rocky peaks under a blue sky", "Skier on a kick turn with skis on the back", "Incremental test with a laptop in the gym", "Table with dishes prepared by the cook", "Chalet living room with mountain views", "Panorama of the snowy Alps"],
+    gallery_alt=["Group on a snowy ridge under clouds", "Line of skiers climbing a skin track", "Snowy rocky peaks under a blue sky", "Skier on a kick turn with skis on the back", "Incremental test with a laptop in the gym", "Table with dishes prepared by the cook", "Panorama of the snowy Alps"],
     rev_h="What they say",
     rev_p="Participants of the 2025 edition, from Pablo's recap video.",
     quotes=[("It was like living five, six or seven years of progress in ski mountaineering in one week.", "Participant · TTC 2025"),
@@ -167,7 +167,7 @@ EN = dict(
     pablo_h="Pablo Ral",
     pablo_role="Founder and technical director",
     pablo=["Technical director and coach of the Chilean skimo team", "Coaches athletes on the ISMF World Cup", "Spanish relay champion (2021 and 2022) and Spanish sprint runner-up (2024)", "Has raced Pierra Menta, Trofeo Mezzalama and Tour du Rutor"],
-    team=[("Daniel Izquierdo", "Coach · methodology"), ("Antonio Manuel Díaz", "Manager · doctor"), ("José Carlos Núñez", "Nutrition"), ("Llorenç", "Physiotherapy"), ("Javi Martín", "Guide"), ("Víctor Pérez", "Photo and video"), ("Joaquín", "Cook")],
+    team=[("Daniel Izquierdo", "Coach · methodology"), ("José Carlos Núñez", "Nutrition"), ("Llorenç", "Physiotherapy"), ("Javi Martín", "Guide"), ("Víctor Pérez", "Photo and video"), ("Joaquín", "Cook")],
     team_note="2026 edition team. Photos by Víctor Pérez.",
     prac_h="Before you come",
     prac=[("Getting there", "The nearest airport is Geneva. In November there are no shuttles or direct buses: when you sign up we give you the group transfer time, before you book your flight."),
@@ -188,7 +188,7 @@ EN = dict(
     foot="Tignes Training Camp · Tignes, French Alps",
 )
 
-GALLERY = ["hero", "subida", "cumbres", "vuelta", "test", "comida", "salon", "panorama"]
+GALLERY = ["hero", "subida", "cumbres", "vuelta", "test", "comida", "panorama"]
 
 
 def e(s):
