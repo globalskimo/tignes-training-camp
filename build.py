@@ -137,7 +137,7 @@ ES = dict(
     form_eyebrow="Priority List 2027 abierta",
     form_h="Quiero ir al Tignes Training Camp",
     form_p="Rellena el formulario para optar a una plaza en alguna de las dos semanas de noviembre. Te escribiremos antes que a nadie cuando abramos las inscripciones.",
-    form_points=["Semana 1 · Competición: 6 – 13 noviembre", "Semana 2 · Ski Touring: 14 – 21 noviembre", "Plazas limitadas: 6-8 por semana", "Incluye un año en la comunidad Out Tracker Team"],
+    form_points=["Semana 1 · Competición: 6 – 13 noviembre", "Semana 2 · Ski Touring: 14 – 21 noviembre", "Plazas limitadas: 6-8 por semana"],
     l_name="Nombre y apellidos", l_email="Correo electrónico", l_phone="Teléfono (WhatsApp)", l_place="País y ciudad",
     l_week="¿Qué semana te interesa?", week_labels=["Semana 1 · Competición", "Semana 2 · Ski Touring", "Aún no lo sé"],
     l_exp="Cuéntanos tu experiencia en esquí de montaña (y en competición, si compites)",
@@ -261,7 +261,7 @@ EN = dict(
     form_eyebrow="Priority List 2027 now open",
     form_h="I want to join the Tignes Training Camp",
     form_p="Fill in the form to apply for a place in one of the two November weeks. We'll write to you before anyone else when bookings open.",
-    form_points=["Week 1 · Racing: 6 – 13 November", "Week 2 · Ski Touring: 14 – 21 November", "Limited places: 6-8 per week", "Includes one year in the Out Tracker Team community"],
+    form_points=["Week 1 · Racing: 6 – 13 November", "Week 2 · Ski Touring: 14 – 21 November", "Limited places: 6-8 per week"],
     l_name="Full name", l_email="Email", l_phone="Phone (WhatsApp)", l_place="Country and city",
     l_week="Which week are you interested in?", week_labels=["Week 1 · Racing", "Week 2 · Ski Touring", "Not sure yet"],
     l_exp="Tell us about your ski mountaineering experience (and racing, if you race)",
@@ -373,7 +373,7 @@ def page(t):
 <div class="ih"><p class="eyebrow">{e(t["inc_eyebrow"])}</p><h2>{e(t["inc_h"])}</h2></div>
 <ol class="incl">{inc}</ol>
 <div class="offer">
-<div class="bonus"><span class="pill">{e(t["bonus_tag"])}</span><h3>{e(t["bonus_h"])}</h3><p>{e(t["bonus_p"])}</p></div>
+
 <div class="price"><p>{e(t["price_label"])}</p><b>{e(t["price"])}</b><span>{e(t["price_note"])}</span><a class="btn" href="#form">{e(t["cta_main"])}</a></div>
 </div>
 </div></section>
