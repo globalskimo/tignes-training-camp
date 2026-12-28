@@ -8,6 +8,7 @@ ROOT = pathlib.Path(__file__).parent
 PROVISIONAL = True
 SITE = "https://tignestrainingcamp.com"
 
+# Vídeo de portada: video/hero.mp4 (1080p) y hero-m.mp4 (móvil), montados con video/montage.swift y video/plan.txt (sin dron).
 # Google Form «TTC 2027 · Priority List» (cuenta Global Skimo)
 FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfYX8sg9HY12Ya2qV99hodVK3XbwnPYoez1nXg3QAAm0r2deA"
 F = dict(name="entry.741930871", email="entry.1668159013", phone="entry.1504773850",
@@ -339,7 +340,7 @@ def page(t):
 <a class="lang" href="{t["other"]}" hreflang="{other_lang}">{t["other_label"]}</a><a class="btn sm" href="#form">{e(t["cta"])}</a></div></header>
 <main>
 <section class="hero">
-<video autoplay muted loop playsinline preload="metadata" poster="img/lago-poster.jpg" aria-hidden="true"><source src="video/lago.mp4" type="video/mp4"></video>
+<video autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-hidden="true"><source src="video/hero-m.mp4" type="video/mp4" media="(max-width: 800px)"><source src="video/hero.mp4" type="video/mp4"></video>
 <div class="shade"></div>
 <div class="wrap copy"><p class="kicker">{e(t["kicker"])}</p><h1>{e(t["h1"])}</h1><p class="lead">{e(t["lead"])}</p>
 <div class="ctas"><a class="btn" href="#form">{e(t["cta_main"])}</a><a class="btn ghost" href="#{ids[2]}">{e(t["cta2"])}</a></div></div>
